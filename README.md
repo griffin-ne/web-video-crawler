@@ -72,7 +72,7 @@ sudo yum install ffmpeg ffmpeg-devel
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/griffin.tao-ne/web-video-crawler.git
+git clone https://github.com/griffin-ne/web-video-crawler.git
 cd web-video-crawler
 
 # 2. 构建项目（Release模式，性能最优）
